@@ -1,0 +1,22 @@
+{
+    "manifest_version": 3,
+    "name": "LinkedIn Profile Visitor",
+    "version": "1.0",
+    "description": "Automatically visit LinkedIn profiles from Excel/CSV files with controlled timing",
+    "permissions": [
+      "activeTab",
+      "tabs",
+      "storage"
+    ],
+    "host_permissions": [
+      "https://www.linkedin.com/*",
+      "https://linkedin.com/*"
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "LinkedIn Profile Visitor"
+    },
+    "background": {
+      "service_worker": "background.js"
+    }
+  }
