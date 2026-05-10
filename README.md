@@ -2,7 +2,7 @@
 
 ![Version](https://img.shields.io/badge/version-1.0-blue)
 ![Manifest](https://img.shields.io/badge/manifest-V3-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+
 
 A lightweight and efficient Chrome Extension built to automate LinkedIn profile visits. This tool helps users automate networking or lead generation tasks by visiting a list of profiles with customizable time intervals to ensure natural browsing behavior.
 
